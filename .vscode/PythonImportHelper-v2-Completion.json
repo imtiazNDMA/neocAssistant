@@ -1,0 +1,2081 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "glob",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "glob",
+        "description": "glob",
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "sysconfig",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sysconfig",
+        "description": "sysconfig",
+        "detail": "sysconfig",
+        "documentation": {}
+    },
+    {
+        "label": "tempfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tempfile",
+        "description": "tempfile",
+        "detail": "tempfile",
+        "documentation": {}
+    },
+    {
+        "label": "winreg",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "winreg",
+        "description": "winreg",
+        "detail": "winreg",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncGenerator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncGenerator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "asdict",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "asdict",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "tool_registry",
+        "importPath": "agents.agent_tools",
+        "description": "agents.agent_tools",
+        "isExtraImport": true,
+        "detail": "agents.agent_tools",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "UploadFile",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "File",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Form",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocket",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocketDisconnect",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "container",
+        "importPath": "core.container",
+        "description": "core.container",
+        "isExtraImport": true,
+        "detail": "core.container",
+        "documentation": {}
+    },
+    {
+        "label": "container",
+        "importPath": "core.container",
+        "description": "core.container",
+        "isExtraImport": true,
+        "detail": "core.container",
+        "documentation": {}
+    },
+    {
+        "label": "container",
+        "importPath": "core.container",
+        "description": "core.container",
+        "isExtraImport": true,
+        "detail": "core.container",
+        "documentation": {}
+    },
+    {
+        "label": "container",
+        "importPath": "core.container",
+        "description": "core.container",
+        "isExtraImport": true,
+        "detail": "core.container",
+        "documentation": {}
+    },
+    {
+        "label": "lifespan_container",
+        "importPath": "core.container",
+        "description": "core.container",
+        "isExtraImport": true,
+        "detail": "core.container",
+        "documentation": {}
+    },
+    {
+        "label": "container",
+        "importPath": "core.container",
+        "description": "core.container",
+        "isExtraImport": true,
+        "detail": "core.container",
+        "documentation": {}
+    },
+    {
+        "label": "PakistanDisasterAgent",
+        "importPath": "agents.disaster_agent",
+        "description": "agents.disaster_agent",
+        "isExtraImport": true,
+        "detail": "agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "PakistanDisasterAgent",
+        "importPath": "agents.disaster_agent",
+        "description": "agents.disaster_agent",
+        "isExtraImport": true,
+        "detail": "agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "PakistanDisasterAgent",
+        "importPath": "agents.disaster_agent",
+        "description": "agents.disaster_agent",
+        "isExtraImport": true,
+        "detail": "agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "importPath": "api.endpoints",
+        "description": "api.endpoints",
+        "isExtraImport": true,
+        "detail": "api.endpoints",
+        "documentation": {}
+    },
+    {
+        "label": "BaseSettings",
+        "importPath": "pydantic_settings",
+        "description": "pydantic_settings",
+        "isExtraImport": true,
+        "detail": "pydantic_settings",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "VectorStore",
+        "importPath": "services.vector_store",
+        "description": "services.vector_store",
+        "isExtraImport": true,
+        "detail": "services.vector_store",
+        "documentation": {}
+    },
+    {
+        "label": "OllamaService",
+        "importPath": "services.ollama_service",
+        "description": "services.ollama_service",
+        "isExtraImport": true,
+        "detail": "services.ollama_service",
+        "documentation": {}
+    },
+    {
+        "label": "OllamaService",
+        "importPath": "services.ollama_service",
+        "description": "services.ollama_service",
+        "isExtraImport": true,
+        "detail": "services.ollama_service",
+        "documentation": {}
+    },
+    {
+        "label": "RAGPipeline",
+        "importPath": "services.rag_pipeline",
+        "description": "services.rag_pipeline",
+        "isExtraImport": true,
+        "detail": "services.rag_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "DocumentIngestionService",
+        "importPath": "services.document_ingestion",
+        "description": "services.document_ingestion",
+        "isExtraImport": true,
+        "detail": "services.document_ingestion",
+        "documentation": {}
+    },
+    {
+        "label": "CacheService",
+        "importPath": "services.cache_service",
+        "description": "services.cache_service",
+        "isExtraImport": true,
+        "detail": "services.cache_service",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "redis.asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "redis.asyncio",
+        "description": "redis.asyncio",
+        "detail": "redis.asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "PyPDF2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "PyPDF2",
+        "description": "PyPDF2",
+        "detail": "PyPDF2",
+        "documentation": {}
+    },
+    {
+        "label": "docx",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "docx",
+        "description": "docx",
+        "detail": "docx",
+        "documentation": {}
+    },
+    {
+        "label": "httpx",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "httpx",
+        "description": "httpx",
+        "detail": "httpx",
+        "documentation": {}
+    },
+    {
+        "label": "OllamaLLM",
+        "importPath": "langchain_ollama",
+        "description": "langchain_ollama",
+        "isExtraImport": true,
+        "detail": "langchain_ollama",
+        "documentation": {}
+    },
+    {
+        "label": "OllamaEmbeddings",
+        "importPath": "langchain_ollama",
+        "description": "langchain_ollama",
+        "isExtraImport": true,
+        "detail": "langchain_ollama",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "faiss",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "faiss",
+        "description": "faiss",
+        "detail": "faiss",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "pickle",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pickle",
+        "description": "pickle",
+        "detail": "pickle",
+        "documentation": {}
+    },
+    {
+        "label": "websockets",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "websockets",
+        "description": "websockets",
+        "detail": "websockets",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"Scripts\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"neocgpt\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\\\Lib\\\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"Scripts\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"neocgpt\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\\\Lib\\\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"neocgpt\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\\\Lib\\\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"neocgpt\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\\\Lib\\\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"neocgpt\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\\\Lib\\\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"..\\\\Lib\\\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "Tee",
+        "kind": 6,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "class Tee:\n    def __init__(self, file):\n        self.f = file\n    def write(self, what):\n        if self.f is not None:\n            try:\n                self.f.write(what.replace(\"\\n\", \"\\r\\n\"))\n            except OSError:\n                pass\n        tee_f.write(what)",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "get_root_hkey",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def get_root_hkey():\n    try:\n        winreg.OpenKey(\n            winreg.HKEY_LOCAL_MACHINE, root_key_name, 0, winreg.KEY_CREATE_SUB_KEY\n        )\n        return winreg.HKEY_LOCAL_MACHINE\n    except OSError:\n        # Either not exist, or no permissions to create subkey means\n        # must be HKCU\n        return winreg.HKEY_CURRENT_USER",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "create_shortcut",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def create_shortcut(\n    path, description, filename, arguments=\"\", workdir=\"\", iconpath=\"\", iconindex=0\n):\n    import pythoncom\n    from win32com.shell import shell\n    ilink = pythoncom.CoCreateInstance(\n        shell.CLSID_ShellLink,\n        None,\n        pythoncom.CLSCTX_INPROC_SERVER,\n        shell.IID_IShellLink,",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "get_special_folder_path",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def get_special_folder_path(path_name):\n    from win32com.shell import shell, shellcon\n    for maybe in \"\"\"\n        CSIDL_COMMON_STARTMENU CSIDL_STARTMENU CSIDL_COMMON_APPDATA\n        CSIDL_LOCAL_APPDATA CSIDL_APPDATA CSIDL_COMMON_DESKTOPDIRECTORY\n        CSIDL_DESKTOPDIRECTORY CSIDL_COMMON_STARTUP CSIDL_STARTUP\n        CSIDL_COMMON_PROGRAMS CSIDL_PROGRAMS CSIDL_PROGRAM_FILES_COMMON\n        CSIDL_PROGRAM_FILES CSIDL_FONTS\"\"\".split():\n        if maybe == path_name:\n            csidl = getattr(shellcon, maybe)",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "CopyTo",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def CopyTo(desc, src, dest):\n    import win32api\n    import win32con\n    while 1:\n        try:\n            win32api.CopyFile(src, dest, 0)\n            return\n        except win32api.error as details:\n            if details.winerror == 5:  # access denied - user not admin.\n                raise",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "LoadSystemModule",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def LoadSystemModule(lib_dir, modname):\n    # See if this is a debug build.\n    import importlib.machinery\n    import importlib.util\n    suffix = \"_d\" if \"_d.pyd\" in importlib.machinery.EXTENSION_SUFFIXES else \"\"\n    filename = \"%s%d%d%s.dll\" % (\n        modname,\n        sys.version_info.major,\n        sys.version_info.minor,\n        suffix,",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "SetPyKeyVal",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def SetPyKeyVal(key_name, value_name, value):\n    root_hkey = get_root_hkey()\n    root_key = winreg.OpenKey(root_hkey, root_key_name)\n    try:\n        my_key = winreg.CreateKey(root_key, key_name)\n        try:\n            winreg.SetValueEx(my_key, value_name, 0, winreg.REG_SZ, value)\n            if verbose:\n                print(f\"-> {root_key_name}\\\\{key_name}[{value_name}]={value!r}\")\n        finally:",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "UnsetPyKeyVal",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def UnsetPyKeyVal(key_name, value_name, delete_key=False):\n    root_hkey = get_root_hkey()\n    root_key = winreg.OpenKey(root_hkey, root_key_name)\n    try:\n        my_key = winreg.OpenKey(root_key, key_name, 0, winreg.KEY_SET_VALUE)\n        try:\n            winreg.DeleteValue(my_key, value_name)\n            if verbose:\n                print(f\"-> DELETE {root_key_name}\\\\{key_name}[{value_name}]\")\n        finally:",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterCOMObjects",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def RegisterCOMObjects(register=True):\n    import win32com.server.register\n    if register:\n        func = win32com.server.register.RegisterClasses\n    else:\n        func = win32com.server.register.UnregisterClasses\n    flags = {}\n    if not verbose:\n        flags[\"quiet\"] = 1\n    for module, klass_name in com_modules:",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterHelpFile",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def RegisterHelpFile(register=True, lib_dir=None):\n    if lib_dir is None:\n        lib_dir = sysconfig.get_paths()[\"platlib\"]\n    if register:\n        # Register the .chm help file.\n        chm_file = os.path.join(lib_dir, \"PyWin32.chm\")\n        if os.path.isfile(chm_file):\n            # This isn't recursive, so if 'Help' doesn't exist, we croak\n            SetPyKeyVal(\"Help\", None, None)\n            SetPyKeyVal(\"Help\\\\Pythonwin Reference\", None, chm_file)",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterPythonwin",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def RegisterPythonwin(register=True, lib_dir=None):\n    \"\"\"Add (or remove) Pythonwin to context menu for python scripts.\n    ??? Should probably also add Edit command for pys files also.\n    Also need to remove these keys on uninstall, but there's no function\n    to add registry entries to uninstall log ???\n    \"\"\"\n    import os\n    if lib_dir is None:\n        lib_dir = sysconfig.get_paths()[\"platlib\"]\n    classes_root = get_root_hkey()",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "get_shortcuts_folder",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def get_shortcuts_folder():\n    if get_root_hkey() == winreg.HKEY_LOCAL_MACHINE:\n        try:\n            fldr = get_special_folder_path(\"CSIDL_COMMON_PROGRAMS\")\n        except OSError:\n            # No CSIDL_COMMON_PROGRAMS on this platform\n            fldr = get_special_folder_path(\"CSIDL_PROGRAMS\")\n    else:\n        # non-admin install - always goes in this user's start menu.\n        fldr = get_special_folder_path(\"CSIDL_PROGRAMS\")",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "get_system_dir",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def get_system_dir():\n    import win32api  # we assume this exists.\n    try:\n        import pythoncom\n        import win32process\n        from win32com.shell import shell, shellcon\n        try:\n            if win32process.IsWow64Process():\n                return shell.SHGetSpecialFolderPath(0, shellcon.CSIDL_SYSTEMX86)\n            return shell.SHGetSpecialFolderPath(0, shellcon.CSIDL_SYSTEM)",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "fixup_dbi",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def fixup_dbi():\n    # We used to have a dbi.pyd with our .pyd files, but now have a .py file.\n    # If the user didn't uninstall, they will find the .pyd which will cause\n    # problems - so handle that.\n    import win32api\n    import win32con\n    pyd_name = os.path.join(os.path.dirname(win32api.__file__), \"dbi.pyd\")\n    pyd_d_name = os.path.join(os.path.dirname(win32api.__file__), \"dbi_d.pyd\")\n    py_name = os.path.join(os.path.dirname(win32con.__file__), \"dbi.py\")\n    for this_pyd in (pyd_name, pyd_d_name):",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "install",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def install(lib_dir):\n    import traceback\n    # The .pth file is now installed as a regular file.\n    # Create the .pth file in the site-packages dir, and use only relative paths\n    # We used to write a .pth directly to sys.prefix - clobber it.\n    if os.path.isfile(os.path.join(sys.prefix, \"pywin32.pth\")):\n        os.unlink(os.path.join(sys.prefix, \"pywin32.pth\"))\n    # The .pth may be new and therefore not loaded in this session.\n    # Setup the paths just in case.\n    for name in \"win32 win32\\\\lib Pythonwin\".split():",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "uninstall",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def uninstall(lib_dir):\n    # First ensure our system modules are loaded from pywin32_system, so\n    # we can remove the ones we copied...\n    LoadSystemModule(lib_dir, \"pywintypes\")\n    LoadSystemModule(lib_dir, \"pythoncom\")\n    try:\n        RegisterCOMObjects(False)\n    except Exception as why:\n        print(f\"Failed to unregister COM objects: {why}\")\n    try:",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "verify_destination",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def verify_destination(location: str) -> str:\n    location = os.path.abspath(location)\n    if not os.path.isdir(location):\n        raise argparse.ArgumentTypeError(\n            f'Path \"{location}\" is not an existing directory!'\n        )\n    return location\ndef main():\n    parser = argparse.ArgumentParser(\n        formatter_class=argparse.RawDescriptionHelpFormatter,",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "def main():\n    parser = argparse.ArgumentParser(\n        formatter_class=argparse.RawDescriptionHelpFormatter,\n        description=\"\"\"A post-install script for the pywin32 extensions.\n    * Typical usage:\n    > python -m pywin32_postinstall -install\n    * or (shorter but you don't have control over which python environment is used)\n    > pywin32_postinstall -install\n    You need to execute this script, with a '-install' parameter,\n    to ensure the environment is setup correctly to install COM objects, services, etc.",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "tee_f",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "tee_f = open(\n    os.path.join(\n        tempfile.gettempdir(),  # Send output somewhere so it can be found if necessary...\n        \"pywin32_postinstall.log\",\n    ),\n    \"w\",\n)\nclass Tee:\n    def __init__(self, file):\n        self.f = file",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "sys.stderr",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "sys.stderr = Tee(sys.stderr)\nsys.stdout = Tee(sys.stdout)\ncom_modules = [\n    # module_name,                      class_names\n    (\"win32com.servers.interp\", \"Interpreter\"),\n    (\"win32com.servers.dictionary\", \"DictionaryPolicy\"),\n    (\"win32com.axscript.client.pyscript\", \"PyScript\"),\n]\n# Is this a 'silent' install - ie, avoid all dialogs.\n# Different than 'verbose'",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "sys.stdout",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "sys.stdout = Tee(sys.stdout)\ncom_modules = [\n    # module_name,                      class_names\n    (\"win32com.servers.interp\", \"Interpreter\"),\n    (\"win32com.servers.dictionary\", \"DictionaryPolicy\"),\n    (\"win32com.axscript.client.pyscript\", \"PyScript\"),\n]\n# Is this a 'silent' install - ie, avoid all dialogs.\n# Different than 'verbose'\nsilent = 0",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "com_modules",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "com_modules = [\n    # module_name,                      class_names\n    (\"win32com.servers.interp\", \"Interpreter\"),\n    (\"win32com.servers.dictionary\", \"DictionaryPolicy\"),\n    (\"win32com.axscript.client.pyscript\", \"PyScript\"),\n]\n# Is this a 'silent' install - ie, avoid all dialogs.\n# Different than 'verbose'\nsilent = 0\n# Verbosity of output messages.",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "silent",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "silent = 0\n# Verbosity of output messages.\nverbose = 1\nroot_key_name = \"Software\\\\Python\\\\PythonCore\\\\\" + sys.winver\ndef get_root_hkey():\n    try:\n        winreg.OpenKey(\n            winreg.HKEY_LOCAL_MACHINE, root_key_name, 0, winreg.KEY_CREATE_SUB_KEY\n        )\n        return winreg.HKEY_LOCAL_MACHINE",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "verbose",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "verbose = 1\nroot_key_name = \"Software\\\\Python\\\\PythonCore\\\\\" + sys.winver\ndef get_root_hkey():\n    try:\n        winreg.OpenKey(\n            winreg.HKEY_LOCAL_MACHINE, root_key_name, 0, winreg.KEY_CREATE_SUB_KEY\n        )\n        return winreg.HKEY_LOCAL_MACHINE\n    except OSError:\n        # Either not exist, or no permissions to create subkey means",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "root_key_name",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_postinstall",
+        "description": ".venv.Scripts.pywin32_postinstall",
+        "peekOfCode": "root_key_name = \"Software\\\\Python\\\\PythonCore\\\\\" + sys.winver\ndef get_root_hkey():\n    try:\n        winreg.OpenKey(\n            winreg.HKEY_LOCAL_MACHINE, root_key_name, 0, winreg.KEY_CREATE_SUB_KEY\n        )\n        return winreg.HKEY_LOCAL_MACHINE\n    except OSError:\n        # Either not exist, or no permissions to create subkey means\n        # must be HKCU",
+        "detail": ".venv.Scripts.pywin32_postinstall",
+        "documentation": {}
+    },
+    {
+        "label": "run_test",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_testall",
+        "description": ".venv.Scripts.pywin32_testall",
+        "peekOfCode": "def run_test(script, cmdline_extras):\n    dirname, scriptname = os.path.split(script)\n    # some tests prefer to be run from their directory.\n    cmd = [sys.executable, \"-u\", scriptname] + cmdline_extras\n    print(\"--- Running '%s' ---\" % script)\n    sys.stdout.flush()\n    result = subprocess.run(cmd, check=False, cwd=dirname)\n    print(f\"*** Test script '{script}' exited with {result.returncode}\")\n    sys.stdout.flush()\n    if result.returncode:",
+        "detail": ".venv.Scripts.pywin32_testall",
+        "documentation": {}
+    },
+    {
+        "label": "find_and_run",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_testall",
+        "description": ".venv.Scripts.pywin32_testall",
+        "peekOfCode": "def find_and_run(possible_locations, extras):\n    for maybe in possible_locations:\n        if os.path.isfile(maybe):\n            run_test(maybe, extras)\n            break\n    else:\n        raise RuntimeError(\n            \"Failed to locate a test script in one of %s\" % possible_locations\n        )\ndef main():",
+        "detail": ".venv.Scripts.pywin32_testall",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": ".venv.Scripts.pywin32_testall",
+        "description": ".venv.Scripts.pywin32_testall",
+        "peekOfCode": "def main():\n    import argparse\n    code_directories = [project_root] + site_packages\n    parser = argparse.ArgumentParser(\n        description=\"A script to trigger tests in all subprojects of PyWin32.\"\n    )\n    parser.add_argument(\n        \"-no-user-interaction\",\n        default=False,\n        action=\"store_true\",",
+        "detail": ".venv.Scripts.pywin32_testall",
+        "documentation": {}
+    },
+    {
+        "label": "project_root",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_testall",
+        "description": ".venv.Scripts.pywin32_testall",
+        "peekOfCode": "project_root = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))\nsite_packages = [site.getusersitepackages()] + site.getsitepackages()\nfailures = []\n# Run a test using subprocess and wait for the result.\n# If we get an returncode != 0, we know that there was an error, but we don't\n# abort immediately - we run as many tests as we can.\ndef run_test(script, cmdline_extras):\n    dirname, scriptname = os.path.split(script)\n    # some tests prefer to be run from their directory.\n    cmd = [sys.executable, \"-u\", scriptname] + cmdline_extras",
+        "detail": ".venv.Scripts.pywin32_testall",
+        "documentation": {}
+    },
+    {
+        "label": "site_packages",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_testall",
+        "description": ".venv.Scripts.pywin32_testall",
+        "peekOfCode": "site_packages = [site.getusersitepackages()] + site.getsitepackages()\nfailures = []\n# Run a test using subprocess and wait for the result.\n# If we get an returncode != 0, we know that there was an error, but we don't\n# abort immediately - we run as many tests as we can.\ndef run_test(script, cmdline_extras):\n    dirname, scriptname = os.path.split(script)\n    # some tests prefer to be run from their directory.\n    cmd = [sys.executable, \"-u\", scriptname] + cmdline_extras\n    print(\"--- Running '%s' ---\" % script)",
+        "detail": ".venv.Scripts.pywin32_testall",
+        "documentation": {}
+    },
+    {
+        "label": "failures",
+        "kind": 5,
+        "importPath": ".venv.Scripts.pywin32_testall",
+        "description": ".venv.Scripts.pywin32_testall",
+        "peekOfCode": "failures = []\n# Run a test using subprocess and wait for the result.\n# If we get an returncode != 0, we know that there was an error, but we don't\n# abort immediately - we run as many tests as we can.\ndef run_test(script, cmdline_extras):\n    dirname, scriptname = os.path.split(script)\n    # some tests prefer to be run from their directory.\n    cmd = [sys.executable, \"-u\", scriptname] + cmdline_extras\n    print(\"--- Running '%s' ---\" % script)\n    sys.stdout.flush()",
+        "detail": ".venv.Scripts.pywin32_testall",
+        "documentation": {}
+    },
+    {
+        "label": "ToolParameter",
+        "kind": 6,
+        "importPath": "backend.agents.agent_tools",
+        "description": "backend.agents.agent_tools",
+        "peekOfCode": "class ToolParameter:\n    \"\"\"Schema for a tool parameter.\"\"\"\n    name: str\n    type: str\n    description: str\n    required: bool = True\n    default: Any = None\n@dataclass\nclass Tool:\n    \"\"\"Definition of an agent tool.\"\"\"",
+        "detail": "backend.agents.agent_tools",
+        "documentation": {}
+    },
+    {
+        "label": "Tool",
+        "kind": 6,
+        "importPath": "backend.agents.agent_tools",
+        "description": "backend.agents.agent_tools",
+        "peekOfCode": "class Tool:\n    \"\"\"Definition of an agent tool.\"\"\"\n    name: str\n    description: str\n    parameters: List[ToolParameter]\n    function: Callable\n    category: str = \"general\"\nclass ToolRegistry:\n    \"\"\"Registry for managing agent tools.\"\"\"\n    def __init__(self):",
+        "detail": "backend.agents.agent_tools",
+        "documentation": {}
+    },
+    {
+        "label": "ToolRegistry",
+        "kind": 6,
+        "importPath": "backend.agents.agent_tools",
+        "description": "backend.agents.agent_tools",
+        "peekOfCode": "class ToolRegistry:\n    \"\"\"Registry for managing agent tools.\"\"\"\n    def __init__(self):\n        self.tools: Dict[str, Tool] = {}\n        self._register_default_tools()\n    def register_tool(self, tool: Tool):\n        \"\"\"Register a new tool.\"\"\"\n        self.tools[tool.name] = tool\n        logger.info(f\"Registered tool: {tool.name}\")\n    def get_tool(self, name: str) -> Optional[Tool]:",
+        "detail": "backend.agents.agent_tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool_registry",
+        "kind": 5,
+        "importPath": "backend.agents.agent_tools",
+        "description": "backend.agents.agent_tools",
+        "peekOfCode": "tool_registry = ToolRegistry()",
+        "detail": "backend.agents.agent_tools",
+        "documentation": {}
+    },
+    {
+        "label": "AgentMessage",
+        "kind": 6,
+        "importPath": "backend.agents.disaster_agent",
+        "description": "backend.agents.disaster_agent",
+        "peekOfCode": "class AgentMessage:\n    \"\"\"Represents a message in agent conversation.\"\"\"\n    id: str\n    timestamp: datetime\n    role: str  # 'user', 'assistant', 'system'\n    content: str\n    metadata: Optional[Dict[str, Any]] = None\n@dataclass\nclass AgentSession:\n    \"\"\"Represents an agent session with context and memory.\"\"\"",
+        "detail": "backend.agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "AgentSession",
+        "kind": 6,
+        "importPath": "backend.agents.disaster_agent",
+        "description": "backend.agents.disaster_agent",
+        "peekOfCode": "class AgentSession:\n    \"\"\"Represents an agent session with context and memory.\"\"\"\n    id: str\n    created_at: datetime\n    last_updated: datetime\n    messages: List[AgentMessage]\n    context: Dict[str, Any]\n    user_id: Optional[str] = None\n    disaster_type: Optional[str] = None\n    location: Optional[str] = None",
+        "detail": "backend.agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "PakistanDisasterAgent",
+        "kind": 6,
+        "importPath": "backend.agents.disaster_agent",
+        "description": "backend.agents.disaster_agent",
+        "peekOfCode": "class PakistanDisasterAgent:\n    \"\"\"Context-aware agent for Pakistan National Disaster Management Authority (NDMA) operations.\"\"\"\n    def __init__(self, rag_pipeline=None):\n        self.sessions: Dict[str, AgentSession] = {}\n        self.max_session_age_hours = 24\n        self.max_messages_per_session = 50\n        self.rag_pipeline = rag_pipeline or default_rag_pipeline\n        # Disaster-specific context templates (Pakistan-focused)\n        self.disaster_contexts = {\n            \"earthquake\": {",
+        "detail": "backend.agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "pakistan_disaster_agent",
+        "kind": 5,
+        "importPath": "backend.agents.disaster_agent",
+        "description": "backend.agents.disaster_agent",
+        "peekOfCode": "pakistan_disaster_agent = PakistanDisasterAgent()",
+        "detail": "backend.agents.disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "AgentMessage",
+        "kind": 6,
+        "importPath": "backend.agents.enhanced_disaster_agent",
+        "description": "backend.agents.enhanced_disaster_agent",
+        "peekOfCode": "class AgentMessage:\n    \"\"\"Represents a message in agent conversation.\"\"\"\n    id: str\n    timestamp: datetime\n    role: str  # 'user', 'assistant', 'system', 'tool'\n    content: str\n    metadata: Optional[Dict[str, Any]] = None\n@dataclass\nclass ReasoningStep:\n    \"\"\"Represents a step in the ReAct reasoning loop.\"\"\"",
+        "detail": "backend.agents.enhanced_disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "ReasoningStep",
+        "kind": 6,
+        "importPath": "backend.agents.enhanced_disaster_agent",
+        "description": "backend.agents.enhanced_disaster_agent",
+        "peekOfCode": "class ReasoningStep:\n    \"\"\"Represents a step in the ReAct reasoning loop.\"\"\"\n    step_number: int\n    thought: str\n    action: Optional[str] = None\n    action_input: Optional[Dict[str, Any]] = None\n    observation: Optional[str] = None\n    timestamp: datetime = None\n    def __post_init__(self):\n        if self.timestamp is None:",
+        "detail": "backend.agents.enhanced_disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "AgentSession",
+        "kind": 6,
+        "importPath": "backend.agents.enhanced_disaster_agent",
+        "description": "backend.agents.enhanced_disaster_agent",
+        "peekOfCode": "class AgentSession:\n    \"\"\"Represents an agent session with context and memory.\"\"\"\n    id: str\n    created_at: datetime\n    last_updated: datetime\n    messages: List[AgentMessage]\n    reasoning_history: List[ReasoningStep]\n    context: Dict[str, Any]\n    user_id: Optional[str] = None\n    disaster_type: Optional[str] = None",
+        "detail": "backend.agents.enhanced_disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "EnhancedDisasterAgent",
+        "kind": 6,
+        "importPath": "backend.agents.enhanced_disaster_agent",
+        "description": "backend.agents.enhanced_disaster_agent",
+        "peekOfCode": "class EnhancedDisasterAgent:\n    \"\"\"Enhanced disaster management agent with ReAct loop and tool integration.\"\"\"\n    def __init__(self, rag_pipeline=None):\n        self.sessions: Dict[str, AgentSession] = {}\n        self.max_session_age_hours = 24\n        self.max_messages_per_session = 50\n        self.tool_registry = tool_registry\n        # Import RAG pipeline\n        if rag_pipeline is None:\n            try:",
+        "detail": "backend.agents.enhanced_disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "enhanced_disaster_agent",
+        "kind": 5,
+        "importPath": "backend.agents.enhanced_disaster_agent",
+        "description": "backend.agents.enhanced_disaster_agent",
+        "peekOfCode": "enhanced_disaster_agent = EnhancedDisasterAgent()",
+        "detail": "backend.agents.enhanced_disaster_agent",
+        "documentation": {}
+    },
+    {
+        "label": "ChatRequest",
+        "kind": 6,
+        "importPath": "backend.api.endpoints.chat",
+        "description": "backend.api.endpoints.chat",
+        "peekOfCode": "class ChatRequest(BaseModel):\n    message: str\n    session_id: Optional[str] = None\n    context: Optional[dict] = None\n    stream: bool = False\n    use_memory: bool = True\n    conversation_history: Optional[List[dict]] = None\nclass ChatResponse(BaseModel):\n    response: str\n    session_id: str",
+        "detail": "backend.api.endpoints.chat",
+        "documentation": {}
+    },
+    {
+        "label": "ChatResponse",
+        "kind": 6,
+        "importPath": "backend.api.endpoints.chat",
+        "description": "backend.api.endpoints.chat",
+        "peekOfCode": "class ChatResponse(BaseModel):\n    response: str\n    session_id: str\n    sources: Optional[List[dict]] = None\n    context: Optional[dict] = None\n    session_summary: Optional[dict] = None\n@router.post(\"/\", response_model=ChatResponse)\nasync def chat(request: ChatRequest):\n    \"\"\"Process chat message with RAG context and agent memory.\"\"\"\n    try:",
+        "detail": "backend.api.endpoints.chat",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.api.endpoints.chat",
+        "description": "backend.api.endpoints.chat",
+        "peekOfCode": "router = APIRouter()\nclass ChatRequest(BaseModel):\n    message: str\n    session_id: Optional[str] = None\n    context: Optional[dict] = None\n    stream: bool = False\n    use_memory: bool = True\n    conversation_history: Optional[List[dict]] = None\nclass ChatResponse(BaseModel):\n    response: str",
+        "detail": "backend.api.endpoints.chat",
+        "documentation": {}
+    },
+    {
+        "label": "DocumentResponse",
+        "kind": 6,
+        "importPath": "backend.api.endpoints.documents",
+        "description": "backend.api.endpoints.documents",
+        "peekOfCode": "class DocumentResponse(BaseModel):\n    id: str\n    filename: str\n    status: str\n    chunks_processed: Optional[int] = None\n    metadata: Optional[Dict[str, Any]] = None\nclass TextIngestionRequest(BaseModel):\n    text: str\n    metadata: Optional[Dict[str, Any]] = None\n    chunk_size: Optional[int] = 1000",
+        "detail": "backend.api.endpoints.documents",
+        "documentation": {}
+    },
+    {
+        "label": "TextIngestionRequest",
+        "kind": 6,
+        "importPath": "backend.api.endpoints.documents",
+        "description": "backend.api.endpoints.documents",
+        "peekOfCode": "class TextIngestionRequest(BaseModel):\n    text: str\n    metadata: Optional[Dict[str, Any]] = None\n    chunk_size: Optional[int] = 1000\n    chunk_overlap: Optional[int] = 200\n@router.post(\"/upload\", response_model=DocumentResponse)\nasync def upload_document(\n    file: UploadFile = File(...),\n    category: Optional[str] = Form(None),\n    priority: Optional[str] = Form(\"medium\"),",
+        "detail": "backend.api.endpoints.documents",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.api.endpoints.documents",
+        "description": "backend.api.endpoints.documents",
+        "peekOfCode": "router = APIRouter()\nclass DocumentResponse(BaseModel):\n    id: str\n    filename: str\n    status: str\n    chunks_processed: Optional[int] = None\n    metadata: Optional[Dict[str, Any]] = None\nclass TextIngestionRequest(BaseModel):\n    text: str\n    metadata: Optional[Dict[str, Any]] = None",
+        "detail": "backend.api.endpoints.documents",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.api.endpoints.health",
+        "description": "backend.api.endpoints.health",
+        "peekOfCode": "router = APIRouter()\n@router.get(\"/\")\nasync def health_check():\n    \"\"\"Basic health check endpoint.\"\"\"\n    return {\n        \"status\": \"healthy\",\n        \"timestamp\": datetime.utcnow().isoformat(),\n        \"version\": \"0.1.0\",\n    }\n@router.get(\"/detailed\")",
+        "detail": "backend.api.endpoints.health",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.api.endpoints",
+        "description": "backend.api.endpoints",
+        "peekOfCode": "router = APIRouter()\n# Include sub-routers\nrouter.include_router(chat_router, prefix=\"/chat\", tags=[\"chat\"])\nrouter.include_router(documents_router, prefix=\"/documents\", tags=[\"documents\"])\nrouter.include_router(health_router, prefix=\"/health\", tags=[\"health\"])",
+        "detail": "backend.api.endpoints",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectionManager",
+        "kind": 6,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "class ConnectionManager:\n    def __init__(self):\n        self.active_connections: list[WebSocket] = []\n    async def connect(self, websocket: WebSocket):\n        await websocket.accept()\n        self.active_connections.append(websocket)\n    def disconnect(self, websocket: WebSocket):\n        self.active_connections.remove(websocket)\n    async def send_personal_message(self, message: str, websocket: WebSocket):\n        await websocket.send_text(message)",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "health_check",
+        "kind": 2,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "def health_check():\n    return {\"status\": \"healthy\", \"version\": \"0.1.0\"}\n@app.post(\"/test-agent\")\nasync def test_agent_endpoint(request_data: dict):\n    \"\"\"Test endpoint for enhanced agent with ReAct loop and tool integration.\"\"\"\n    try:\n        from agents.enhanced_disaster_agent import enhanced_disaster_agent\n        from core.container import container\n        response = await enhanced_disaster_agent.process_message(\n            request_data.get(\"message\", \"\"),",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "app = FastAPI(\n    title=\"neocGPT - Disaster Management RAG System\",\n    description=\"Context-aware Chat System for N.E.O.C\",\n    version=\"0.1.0\",\n)\n# Configure CORS\n# Configure CORS\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=settings.ALLOWED_HOSTS,",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "manager",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "manager = ConnectionManager()\n# @app.on_event(\"startup\")\n# async def startup_event():\n#     logger.info(\"neocGPT server starting up...\")\n#     # Container initialization is handled by lifespan\n# @app.on_event(\"shutdown\")\n# async def shutdown_event():\n#     logger.info(\"neocGPT server shutting down...\")\n#     # Container cleanup is handled by lifespan\n@app.get(\"/\")",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "Settings",
+        "kind": 6,
+        "importPath": "backend.core.config",
+        "description": "backend.core.config",
+        "peekOfCode": "class Settings(BaseSettings):\n    # Application\n    APP_NAME: str = \"neocGPT\"\n    DEBUG: bool = False\n    VERSION: str = \"0.1.0\"\n    # API\n    API_V1_STR: str = \"/api/v1\"\n    ALLOWED_HOSTS: List[str] = [\"*\"]\n    # Ollama\n    OLLAMA_BASE_URL: str = \"http://localhost:11434\"",
+        "detail": "backend.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "kind": 5,
+        "importPath": "backend.core.config",
+        "description": "backend.core.config",
+        "peekOfCode": "settings = Settings()",
+        "detail": "backend.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "Container",
+        "kind": 6,
+        "importPath": "backend.core.container",
+        "description": "backend.core.container",
+        "peekOfCode": "class Container:\n    \"\"\"Dependency injection container for managing service instances.\"\"\"\n    def __init__(self):\n        self._vector_store: Optional[VectorStore] = None\n        self._ollama_service: Optional[OllamaService] = None\n        self._rag_pipeline: Optional[RAGPipeline] = None\n        self._document_ingestion: Optional[DocumentIngestionService] = None\n        self._cache_service: Optional[CacheService] = None\n        self._initialized = False\n    async def initialize(self):",
+        "detail": "backend.core.container",
+        "documentation": {}
+    },
+    {
+        "label": "container",
+        "kind": 5,
+        "importPath": "backend.core.container",
+        "description": "backend.core.container",
+        "peekOfCode": "container = Container()\n@asynccontextmanager\nasync def lifespan_container(app):\n    \"\"\"FastAPI lifespan context manager for container management.\"\"\"\n    await container.initialize()\n    yield\n    await container.cleanup()",
+        "detail": "backend.core.container",
+        "documentation": {}
+    },
+    {
+        "label": "CacheService",
+        "kind": 6,
+        "importPath": "backend.services.cache_service",
+        "description": "backend.services.cache_service",
+        "peekOfCode": "class CacheService:\n    \"\"\"Redis-based caching service for RAG pipeline optimization.\"\"\"\n    def __init__(self):\n        self._redis_client: Optional[redis.Redis] = None\n        self.enabled = settings.REDIS_ENABLED\n        self.ttl_seconds = settings.CACHE_TTL_SECONDS\n    @property\n    def redis_client(self):\n        \"\"\"Lazy load the Redis client.\"\"\"\n        if self._redis_client is None and self.enabled:",
+        "detail": "backend.services.cache_service",
+        "documentation": {}
+    },
+    {
+        "label": "cache_service",
+        "kind": 5,
+        "importPath": "backend.services.cache_service",
+        "description": "backend.services.cache_service",
+        "peekOfCode": "cache_service = CacheService()",
+        "detail": "backend.services.cache_service",
+        "documentation": {}
+    },
+    {
+        "label": "DocumentIngestionService",
+        "kind": 6,
+        "importPath": "backend.services.document_ingestion",
+        "description": "backend.services.document_ingestion",
+        "peekOfCode": "class DocumentIngestionService:\n    \"\"\"Service for ingesting and processing documents into the knowledge base.\"\"\"\n    def __init__(self):\n        self.upload_dir = Path(settings.UPLOAD_DIR)\n        self.upload_dir.mkdir(parents=True, exist_ok=True)\n        self.supported_formats = {\".txt\", \".pdf\", \".docx\", \".md\"}\n    async def ingest_file(\n        self,\n        file_path: Union[str, Path],\n        metadata: Optional[Dict[str, Any]] = None,",
+        "detail": "backend.services.document_ingestion",
+        "documentation": {}
+    },
+    {
+        "label": "document_ingestion",
+        "kind": 5,
+        "importPath": "backend.services.document_ingestion",
+        "description": "backend.services.document_ingestion",
+        "peekOfCode": "document_ingestion = DocumentIngestionService()",
+        "detail": "backend.services.document_ingestion",
+        "documentation": {}
+    },
+    {
+        "label": "ExternalDataService",
+        "kind": 6,
+        "importPath": "backend.services.external_data_service",
+        "description": "backend.services.external_data_service",
+        "peekOfCode": "class ExternalDataService:\n    \"\"\"Service for fetching real-time weather and seismic data from external APIs.\"\"\"\n    def __init__(self):\n        self.client = httpx.AsyncClient(timeout=30.0)\n        # API Endpoints (all free and open-source)\n        self.open_meteo_base = \"https://api.open-meteo.com/v1\"\n        self.usgs_earthquake_base = \"https://earthquake.usgs.gov/fdsnws/event/1\"\n        # Cache for reducing API calls\n        self._weather_cache: Dict[str, Dict[str, Any]] = {}\n        self._earthquake_cache: Optional[List[Dict[str, Any]]] = None",
+        "detail": "backend.services.external_data_service",
+        "documentation": {}
+    },
+    {
+        "label": "external_data_service",
+        "kind": 5,
+        "importPath": "backend.services.external_data_service",
+        "description": "backend.services.external_data_service",
+        "peekOfCode": "external_data_service = ExternalDataService()",
+        "detail": "backend.services.external_data_service",
+        "documentation": {}
+    },
+    {
+        "label": "OllamaService",
+        "kind": 6,
+        "importPath": "backend.services.ollama_service",
+        "description": "backend.services.ollama_service",
+        "peekOfCode": "class OllamaService:\n    \"\"\"LangChain-based service for interacting with Ollama models.\"\"\"\n    def __init__(self):\n        self.base_url = settings.OLLAMA_BASE_URL\n        self.model = settings.OLLAMA_MODEL\n        self.fallback_models = settings.FALLBACK_MODELS\n        self.available_model = None\n        self.llm = None\n        self.embeddings = None\n        # Initialize LangChain components",
+        "detail": "backend.services.ollama_service",
+        "documentation": {}
+    },
+    {
+        "label": "ollama_service",
+        "kind": 5,
+        "importPath": "backend.services.ollama_service",
+        "description": "backend.services.ollama_service",
+        "peekOfCode": "ollama_service = OllamaService()",
+        "detail": "backend.services.ollama_service",
+        "documentation": {}
+    },
+    {
+        "label": "RAGPipeline",
+        "kind": 6,
+        "importPath": "backend.services.rag_pipeline",
+        "description": "backend.services.rag_pipeline",
+        "peekOfCode": "class RAGPipeline:\n    \"\"\"RAG pipeline for context-aware responses.\"\"\"\n    def __init__(self, vector_store=None, ollama_service=None, cache_service=None):\n        # Import for backward compatibility\n        if vector_store is None or ollama_service is None:\n            from .vector_store import vector_store as default_vector_store\n            from .ollama_service import ollama_service as default_ollama_service\n            vector_store = vector_store or default_vector_store\n            ollama_service = ollama_service or default_ollama_service\n        self.vector_store = vector_store",
+        "detail": "backend.services.rag_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "rag_pipeline",
+        "kind": 5,
+        "importPath": "backend.services.rag_pipeline",
+        "description": "backend.services.rag_pipeline",
+        "peekOfCode": "rag_pipeline = RAGPipeline()",
+        "detail": "backend.services.rag_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleOllamaService",
+        "kind": 6,
+        "importPath": "backend.services.simple_ollama_service",
+        "description": "backend.services.simple_ollama_service",
+        "peekOfCode": "class SimpleOllamaService:\n    \"\"\"Simplified Ollama service with direct HTTP API and Unicode handling.\"\"\"\n    def __init__(self):\n        self.base_url = settings.OLLAMA_BASE_URL\n        self.model = settings.OLLAMA_MODEL\n        self.fallback_models = settings.FALLBACK_MODELS\n        self.available_model = None\n    def _clean_unicode_text(self, text: str) -> str:\n        \"\"\"Clean up problematic Unicode characters for Windows.\"\"\"\n        # Proactively clean all text to prevent Unicode errors",
+        "detail": "backend.services.simple_ollama_service",
+        "documentation": {}
+    },
+    {
+        "label": "simple_ollama_service",
+        "kind": 5,
+        "importPath": "backend.services.simple_ollama_service",
+        "description": "backend.services.simple_ollama_service",
+        "peekOfCode": "simple_ollama_service = SimpleOllamaService()",
+        "detail": "backend.services.simple_ollama_service",
+        "documentation": {}
+    },
+    {
+        "label": "VectorStore",
+        "kind": 6,
+        "importPath": "backend.services.vector_store",
+        "description": "backend.services.vector_store",
+        "peekOfCode": "class VectorStore:\n    \"\"\"FAISS-based vector store for document embeddings.\"\"\"\n    def __init__(self, cache_service=None, embeddings_model=None):\n        self.embedding_model = embeddings_model  # LangChain embeddings model\n        self._sentence_transformer = None  # Fallback for sentence-transformers\n        self.index = None\n        self.documents = []  # Store document metadata\n        self.embeddings = []  # Store raw embeddings\n        self.dimension = None\n        self.db_path = settings.VECTOR_DB_PATH",
+        "detail": "backend.services.vector_store",
+        "documentation": {}
+    },
+    {
+        "label": "vector_store",
+        "kind": 5,
+        "importPath": "backend.services.vector_store",
+        "description": "backend.services.vector_store",
+        "peekOfCode": "vector_store = VectorStore()",
+        "detail": "backend.services.vector_store",
+        "documentation": {}
+    },
+    {
+        "label": "health_check",
+        "kind": 2,
+        "importPath": "backend.tests.test_minimal",
+        "description": "backend.tests.test_minimal",
+        "peekOfCode": "def health_check():\n    return {\"status\": \"healthy\", \"version\": \"0.1.0\"}\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8002)",
+        "detail": "backend.tests.test_minimal",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.tests.test_minimal",
+        "description": "backend.tests.test_minimal",
+        "peekOfCode": "app = FastAPI()\n@app.get(\"/health\")\ndef health_check():\n    return {\"status\": \"healthy\", \"version\": \"0.1.0\"}\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"127.0.0.1\", port=8002)",
+        "detail": "backend.tests.test_minimal",
+        "documentation": {}
+    },
+    {
+        "label": "test_health",
+        "kind": 2,
+        "importPath": "backend.test_backend",
+        "description": "backend.test_backend",
+        "peekOfCode": "def test_health():\n    \"\"\"Test the health endpoint\"\"\"\n    try:\n        response = requests.get(\"http://localhost:8000/health\", timeout=5)\n        if response.status_code == 200:\n            print(\"✅ Health endpoint working\")\n            print(f\"Response: {response.json()}\")\n            return True\n        else:\n            print(f\"❌ Health endpoint failed: {response.status_code}\")",
+        "detail": "backend.test_backend",
+        "documentation": {}
+    },
+    {
+        "label": "test_root",
+        "kind": 2,
+        "importPath": "backend.test_backend",
+        "description": "backend.test_backend",
+        "peekOfCode": "def test_root():\n    \"\"\"Test the root endpoint\"\"\"\n    try:\n        response = requests.get(\"http://localhost:8000/\", timeout=5)\n        if response.status_code == 200:\n            print(\"✅ Root endpoint working\")\n            print(f\"Response: {response.json()}\")\n            return True\n        else:\n            print(f\"❌ Root endpoint failed: {response.status_code}\")",
+        "detail": "backend.test_backend",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "backend.test_backend",
+        "description": "backend.test_backend",
+        "peekOfCode": "def main():\n    print(\"Testing neocGPT Backend...\")\n    print(\"=\" * 40)\n    health_ok = test_health()\n    root_ok = test_root()\n    print(\"=\" * 40)\n    if health_ok and root_ok:\n        print(\"✅ All basic tests passed!\")\n        return 0\n    else:",
+        "detail": "backend.test_backend",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0\n    for _ in value:\n        keys.append(i)\n        i += 1\n    return keys",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "frontend.main",
+        "description": "frontend.main",
+        "peekOfCode": "def main():\n    print(\"Hello from frontend!\")\nif __name__ == \"__main__\":\n    main()",
+        "detail": "frontend.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    print(\"Hello from neocgpt!\")\nif __name__ == \"__main__\":\n    main()",
+        "detail": "main",
+        "documentation": {}
+    }
+]
